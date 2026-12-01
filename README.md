@@ -25,3 +25,7 @@ Run the tests with `cargo test --locked`.
 ## Current scope
 
 This pass handles saved snapshots. Attaching to a running runtime and inspecting heaps or schedulers are future work.
+
+## Input limits
+
+Standard input is limited to 1 MiB.
