@@ -85,7 +85,7 @@ mod tests {
     #[test]
     fn example() {
         assert_eq!(
-            run(include_str!("../examples/input.txt"), &[]).unwrap(),
+            run(include_str!("../../examples/input.txt"), &[]).unwrap(),
             "alpha 3/4\nbeta 6/10\ngamma 0/2\n"
         );
     }
