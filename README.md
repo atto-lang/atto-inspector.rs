@@ -142,3 +142,8 @@ This documentation does not independently establish
 feature availability or backend parity.
 
 <!-- atto-cli-bootstrap:end -->
+## Runtime observability integration (candidate)
+
+New library API summarizes bounded, caller-supplied typed mailbox rows by actor generation. Rejects duplicate actor identities (including mixed generations), invalid capacities and over-budget input; exact wide aggregate counts. Existing text CLI unchanged. No live attachment, heap inspection, tenant authentication or capture completeness claim.
+
+Coordinate collection and the shared candidate event ABI with [atto-runtime-observability.rs](https://github.com/atto-lang/atto-runtime-observability.rs/pull/1). These independent host reference tests do not certify runtime capture, eBPF, compiled guest execution or backend parity. Use exact-head source-local CI; no private-source export.
